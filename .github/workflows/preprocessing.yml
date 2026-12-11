@@ -28,6 +28,9 @@ jobs:
         run: |
           python preprocessing/automate_rahmahidayatifitrah.py
 
+      - name: Move output into preprocessing folder
+        run: mv diabetes_preprocessing.csv diabetes_test.csv preprocessing/
+
       - name: Upload preprocessed dataset
         uses: actions/upload-artifact@v4
         with:
